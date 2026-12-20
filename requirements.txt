@@ -1,0 +1,34 @@
+# Financial Intelligence & Forecasting System (NIFTY 50)
+# Recommended interpreter: Python 3.11 or 3.12 (verify wheel support on Python 3.14 before installing).
+# After installing into a clean virtual environment, freeze exact versions for reproducibility:
+#   python -m pip freeze > requirements-lock.txt
+
+# Core Scientific Computing
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+scipy>=1.12,<2.0
+
+# Data Retrieval
+yfinance>=0.2.50,<2.0
+
+# Visualization
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+
+# Statistical Time-Series & Financial Econometrics
+statsmodels>=0.14,<1.0
+arch>=7.0,<9.0
+
+# Machine Learning
+scikit-learn>=1.4,<2.0
+xgboost>=2.0,<4.0
+
+# Deep Learning
+torch>=2.2,<3.0
+
+# Experiment Tracking & Interactive App
+mlflow>=2.12,<4.0
+streamlit>=1.35,<2.0
+
+# Testing
+pytest>=8.0,<10.0
